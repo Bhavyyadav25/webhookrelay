@@ -1,0 +1,10 @@
+{"time":"2026-04-25T11:58:27.061736032+05:30","level":"INFO","msg":"starting webhookrelay","caller":"utils/logger.go:45"}
+{"time":"2026-04-25T11:58:27.062013943+05:30","level":"INFO","msg":"config loaded","caller":"utils/logger.go:45","port":"8080"}
+{"time":"2026-04-25T11:58:27.070170523+05:30","level":"INFO","msg":"✅ Connected to Postgres","caller":"utils/logger.go:45"}
+{"time":"2026-04-25T11:58:27.076458621+05:30","level":"INFO","msg":"db check success","caller":"utils/logger.go:45","time":"2026-04-25T11:58:27.076189+05:30"}
+{"time":"2026-04-25T11:58:27.076542316+05:30","level":"INFO","msg":"app started successfully","caller":"utils/logger.go:45","port":"8080"}
+{"time":"2026-04-25T11:58:56.174257171+05:30","level":"INFO","msg":"starting webhookrelay","caller":"utils/logger.go:45"}
+{"time":"2026-04-25T11:58:56.174950299+05:30","level":"INFO","msg":"config loaded","caller":"utils/logger.go:45","port":"8081"}
+{"time":"2026-04-25T11:58:56.195793107+05:30","level":"INFO","msg":"✅ Connected to Postgres","caller":"utils/logger.go:45"}
+{"time":"2026-04-25T11:58:56.197497215+05:30","level":"INFO","msg":"db check success","caller":"utils/logger.go:45","time":"2026-04-25T11:58:56.196978+05:30"}
+{"time":"2026-04-25T11:58:56.197618647+05:30","level":"INFO","msg":"app started successfully","caller":"utils/logger.go:45","port":"8081"}
